@@ -1,0 +1,66 @@
+<section id="menu" class="menu-section">
+    <div class="container">
+        <h2 class="section-title">Our Menu</h2>
+        
+        <h3 class="category-title">Appetizers</h3>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Calamari Fritti</span>
+                    <span class="price">$14</span>
+                </div>
+                <p>Crispy fried squid served with spicy marinara sauce.</p>
+            </div>
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Bruschetta Duo</span>
+                    <span class="price">$12</span>
+                </div>
+                <p>Toasted sourdough with tomato-basil and olive tapenade.</p>
+            </div>
+        </div>
+
+        <h3 class="category-title">Main Courses</h3>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Pan-Seared Scallops</span>
+                    <span class="price">$32</span>
+                </div>
+                <p>Served over a bed of creamy pea purée and crispy pancetta.</p>
+            </div>
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Wagyu Beef Burger</span>
+                    <span class="price">$26</span>
+                </div>
+                <p>Caramelized onions, truffle aioli, and hand-cut fries.</p>
+            </div>
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Wild Mushroom Pasta</span>
+                    <span class="price">$22</span>
+                </div>
+                <p>Handmade pappardelle with porcini and white wine sauce.</p>
+            </div>
+        </div>
+
+        <h3 class="category-title">Desserts</h3>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Molten Lava Cake</span>
+                    <span class="price">$10</span>
+                </div>
+                <p>Warm chocolate cake with a gooey center and vanilla bean gelatto.</p>
+            </div>
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">Lemon Tart</span>
+                    <span class="price">$9</span>
+                </div>
+                <p>Zesty lemon curd in a buttery shortcrust pastry.</p>
+            </div>
+        </div>
+    </div>
+</section>
